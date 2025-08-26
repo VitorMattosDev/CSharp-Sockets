@@ -1,0 +1,14 @@
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\bin\Debug\net8.0\SocketClient.exe
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\bin\Debug\net8.0\SocketClient.deps.json
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\bin\Debug\net8.0\SocketClient.runtimeconfig.json
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\bin\Debug\net8.0\SocketClient.dll
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\bin\Debug\net8.0\SocketClient.pdb
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.AssemblyInfoInputs.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.AssemblyInfo.cs
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.csproj.CoreCompileInputs.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.dll
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\refint\SocketClient.dll
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.pdb
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\SocketClient.genruntimeconfig.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\SocketBasics\SocketClient\obj\Debug\net8.0\ref\SocketClient.dll
