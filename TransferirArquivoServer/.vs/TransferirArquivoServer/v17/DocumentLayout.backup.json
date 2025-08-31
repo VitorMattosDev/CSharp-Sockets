@@ -7,11 +7,11 @@
       "RelativeMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|solutionrelative:ftserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|c:\\users\\vitor\\desktop\\curso-c#\\sockets\\transferirarquivoserver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|c:\\users\\vitor\\desktop\\curso-c#\\sockets\\transferirarquivoserver\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{285D7881-A725-43C4-ABC2-60B888A1F995}|TransferirArquivoServer.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -31,32 +31,6 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FTServer.cs",
-              "DocumentMoniker": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\FTServer.cs",
-              "RelativeDocumentMoniker": "FTServer.cs",
-              "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\FTServer.cs",
-              "RelativeToolTip": "FTServer.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACYAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T01:38:58.337Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\Form1.cs",
-              "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAwwCQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T01:37:58.411Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -69,6 +43,32 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-29T01:21:22.048Z",
               "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T01:37:58.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FTServer.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\FTServer.cs",
+              "RelativeDocumentMoniker": "FTServer.cs",
+              "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoServer\\FTServer.cs",
+              "RelativeToolTip": "FTServer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwGQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T01:38:58.337Z",
+              "EditorCaption": ""
             }
           ]
         }

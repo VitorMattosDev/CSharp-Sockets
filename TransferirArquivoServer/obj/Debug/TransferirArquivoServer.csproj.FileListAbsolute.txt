@@ -1,0 +1,10 @@
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.csproj.AssemblyReference.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.Form1.resources
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.Properties.Resources.resources
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.csproj.GenerateResource.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.csproj.CoreCompileInputs.cache
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\bin\Debug\TransferirArquivoServer.exe.config
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\bin\Debug\TransferirArquivoServer.exe
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\bin\Debug\TransferirArquivoServer.pdb
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.exe
+C:\Users\vitor\Desktop\Curso-C#\Sockets\TransferirArquivoServer\obj\Debug\TransferirArquivoServer.pdb
