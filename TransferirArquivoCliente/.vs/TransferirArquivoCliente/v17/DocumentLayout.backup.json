@@ -7,7 +7,7 @@
       "RelativeMoniker": "D:0:0:{DFD7CAD9-B553-48D8-837B-FB43CB4F9569}|TransferirArquivoCliente.csproj|solutionrelative:ftcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DFD7CAD9-B553-48D8-837B-FB43CB4F9569}|TransferirArquivoCliente.csproj|c:\\users\\vitor\\desktop\\curso-c#\\sockets\\transferirarquivocliente\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{DFD7CAD9-B553-48D8-837B-FB43CB4F9569}|TransferirArquivoCliente.csproj|C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoCliente\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{DFD7CAD9-B553-48D8-837B-FB43CB4F9569}|TransferirArquivoCliente.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -37,8 +37,7 @@
               "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoCliente\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-30T20:34:30.945Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-08-30T20:34:30.945Z"
             },
             {
               "$type": "Document",
@@ -48,7 +47,7 @@
               "RelativeDocumentMoniker": "FTCliente.cs",
               "ToolTip": "C:\\Users\\vitor\\Desktop\\Curso-C#\\Sockets\\TransferirArquivoCliente\\FTCliente.cs",
               "RelativeToolTip": "FTCliente.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAAAC0AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwE0AAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-30T20:45:39.668Z",
               "EditorCaption": ""
